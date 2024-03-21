@@ -16,8 +16,8 @@
     "typescript": "^5.0.4"
   },
   "scripts": {
-    "dev": "tsc --build --watch",
-    "build": "tsc --build",
+    "dev": "node init && tsc --build --watch",
+    "build": "node init && tsc --build",
     "lint": "eslint . --cache --ext .ts",
     "setup": "pnpm build"
   }

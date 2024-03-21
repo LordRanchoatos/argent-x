@@ -17,8 +17,8 @@
   "module": "./dist/guardian.js",
   "types": "./dist/guardian.d.ts",
   "scripts": {
-    "build": "vite build",
-    "dev": "vite build --watch",
+    "build": "node init && vite build",
+    "dev": "node init && vite build --watch",
     "setup": "pnpm build"
   },
   "dependencies": {
@@ -32,6 +32,6 @@
     "vite-plugin-dts": "^3.0.0"
   },
   "peerDependencies": {
-    "starknet": "6.0.0-beta.11"
+    "starknet": "6.0.0-beta.13"
   }
 }

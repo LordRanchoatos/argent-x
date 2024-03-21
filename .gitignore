@@ -10,7 +10,6 @@ yarn.lock
 
 **/node_modules/
 **/dist/
-.env
 sourcemaps
 coverage
 *.tsbuildinfo
@@ -23,3 +22,4 @@ license-report.md
 vite.config.ts.timestamp-*
 
 report
+config.bat
